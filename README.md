@@ -1,7 +1,7 @@
 ### Hi! 👋
-My name is **Alberto** and I am a PhD student at the University of León.
+My name is **Alberto**, and I hold a **PhD in Production and Computing Engineering** from the University of León (Spain).
 
-In addition, I work as a **Researcher** at the [Robotics Group of the University of León](https://robotica.unileon.es) with a FPU fellowship from the _Ministerio de Ciencia, Innovación y Universidades_.
+I work as a **Researcher** at the [Robotics Group of the University of León](https://robotica.unileon.es). My research focuses on cybersecurity and artificial intelligence, particularly on the application of machine learning techniques to network traffic analysis and anomaly detection.
 
 
 
@@ -12,8 +12,7 @@ You can contact me through the following channels:
 
 > ⚠️ *Do you need to contact me with an encrypted email?* Ask me by email to send you my public PGP key.
 
-More info in my [web](https://amigueldiez.github.io/).
-
+You can find more information about me, my research, and my publications on my [personal website](https://amigueldiez.github.io/).
 
 
 
